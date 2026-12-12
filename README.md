@@ -21,6 +21,8 @@ Every developer has a growing zoo of `.env`, `~/.ssh/config`, `~/.claude/setting
 ### Install
 
 ```bash
+cargo install dotvault-cli
+# or from Git:
 cargo install --git https://github.com/ProstoAndriuha/dotvault
 ```
 

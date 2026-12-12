@@ -1,5 +1,5 @@
 [package]
-name = "dotvault"
+name = "dotvault-cli"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.82"
@@ -9,6 +9,14 @@ repository = "https://github.com/ProstoAndriuha/dotvault"
 readme = "README.md"
 keywords = ["dotfiles", "age", "encryption", "env", "cli"]
 categories = ["command-line-utilities", "cryptography", "config"]
+
+[lib]
+name = "dotvault"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dotvault"
+path = "src/main.rs"
 
 [dependencies]
 age = "0.11"
