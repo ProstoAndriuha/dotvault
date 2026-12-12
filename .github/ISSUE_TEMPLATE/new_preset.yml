@@ -1,0 +1,19 @@
+name: New Tool / AI-Agent Config Preset
+description: Propose a new discovery preset in src/presets/mod.rs
+title: "[preset]: "
+labels: ["integration", "good first issue"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool or AI Agent name
+      placeholder: "e.g. Zed, Windsurf, Ghostty, Neovim, AWS CLI"
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Default config path
+      placeholder: "e.g. ~/.config/zed/settings.json"
+    validations:
+      required: true
